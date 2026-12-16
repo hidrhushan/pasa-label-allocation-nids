@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Label allocation for flow-based intrusion detection under drift: code and derived results"
+authors:
+  - family-names: Chaudhari
+    given-names: Bhushan S.
+    orcid: "https://orcid.org/0000-0002-9414-3066"
+    affiliation: "PCET's Pimpri Chinchwad University, Pune, India"
+  - family-names: Kale
+    given-names: Sunil D.
+    affiliation: "Symbiosis Skills and Professional University, Pune, India"
+  - family-names: Mankar
+    given-names: Nikhilesh P.
+    affiliation: "PCET's Pimpri Chinchwad University, Pune, India"
+license: MIT
+date-released: 2026-12-16
