@@ -1,5 +1,7 @@
 # Label allocation for flow-based intrusion detection under drift
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25281543.svg)](https://doi.org/10.5281/zenodo.25281543)
+
 Code and derived results for the paper
 
 > B. S. Chaudhari, S. D. Kale, N. P. Mankar. *Where should the analyst's labels go? A chronological, budget-matched evaluation of label allocation for flow-based intrusion detection under drift.* Submitted to Computers & Security, 2026.
@@ -43,3 +45,7 @@ The runs in the paper used free Google Colab CPU runtimes; one dataset at one bu
 ## Licence
 
 Code: MIT (see `LICENSE`). Derived results (tables, confusion matrices, ledgers): CC BY 4.0.
+
+## Archive
+
+A citable archive of this repository (version 1.0) is on Zenodo: https://doi.org/10.5281/zenodo.25281543
