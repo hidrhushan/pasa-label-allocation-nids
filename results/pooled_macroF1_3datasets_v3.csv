@@ -1,0 +1,14 @@
+,cic2018,kyoto,unsw,mean_rank
+PASA_C_calibrated,0.1999,0.5925,0.3287,5.1667
+Margin_uncertainty,0.1855,0.6873,0.2607,4.0
+Static,0.1214,0.4105,0.1166,11.3333
+Hybrid_50_random_50_margin,0.1778,0.6907,0.3379,3.0
+Uniform_random,0.1828,0.6575,0.252,6.6667
+Static_calibrated_EM,0.1246,0.4105,0.1166,11.6667
+PASA_proposed,0.1519,0.6681,0.3287,5.8333
+PASA_CI_calibrated_informative_strata_post_hoc,0.1373,0.6708,0.3395,5.3333
+Raw_drift_rate_uniform,0.173,0.6787,0.3058,5.3333
+LBDA_v2_prior_work,0.1463,0.6444,0.2739,7.6667
+Full_labels_reference,0.3486,0.8229,0.3976,
+Uniform_random_calibrated_EM,0.1847,0.6111,0.2501,7.3333
+Adaptive_Random_Forest,0.2735,0.6816,0.196,4.6667
