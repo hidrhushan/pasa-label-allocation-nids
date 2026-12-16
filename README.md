@@ -13,7 +13,7 @@ The study replays Kyoto 2006+, UNSW-NB15 and CSE-CIC-IDS2018 in timestamp order,
 | `src/pasa/` | The experiment package: chronological loaders (`data.py`), all strategies (`methods.py`, `lbda_core.py`), the test-then-label protocol and metrics (`protocol.py`) and the runner (`run.py`). |
 | `notebooks/` | The Google Colab notebooks used for every run: `PASA_experiments_colab_v3.ipynb` (main comparison and ablations at 0.5%) and the three `PASA_v3_budget_*.ipynb` notebooks (0.25% and 1%). |
 | `analysis/` | `analyze_cm.py` (pooled macro-F1 and block tests from confusion matrices), `budget_analysis.py` (budget study). |
-| `results/` | Summary tables and the budget figure. The per-window confusion matrices of every run, the label ledgers and the run metadata are in the Zenodo archive (see below). |
+| `results/` | Summary tables (main comparison, ablations, attack-versus-normal metrics, budget study with block tests), the budget figure, and `confusion_matrices_b0.5.zip`: the per-window confusion matrices of all 156 runs at the 0.5% budget (every strategy and the five ablations, seeds 0-2, plus the full-label reference, on three datasets). Each `.npz` holds `window_cms` (49 windows x C x C), `method` and `seed`; `analysis/analyze_cm.py` recomputes every 0.5% number in the paper from them. |
 
 ## Datasets
 
